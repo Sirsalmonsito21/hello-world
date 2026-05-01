@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    
+}
+
+h1{
+            color: #7935e7;
+}
+h3{
+            color: #2ebee2;
+}
+#parrafo1{
+            font-size: large;
+            font-weight: 600;
+}
